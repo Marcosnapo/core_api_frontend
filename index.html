@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestor de Proyectos - API</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Gestor de Proyectos</h1>
+    </header>
+
+    <main>
+        <section class="project-form-container">
+            <h2>Crear/Editar Proyecto</h2>
+            <form id="project-form">
+                <input type="hidden" id="project-id">
+                <input type="text" id="project-title" placeholder="Título del proyecto" required>
+                <textarea id="project-description" placeholder="Descripción del proyecto" required></textarea>
+                <input type="text" id="project-technology" placeholder="Tecnología utilizada" required>
+                <button type="submit">Guardar Proyecto</button>
+                <button type="button" id="cancel-edit-btn" style="display:none;">Cancelar Edición</button>
+            </form>
+        </section>
+
+        <section class="project-list-container">
+            <h2>Lista de Proyectos</h2>
+            <div id="project-list">
+                </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
